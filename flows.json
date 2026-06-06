@@ -1,0 +1,1352 @@
+[
+    {
+        "id": "de627fe474a2b1ba",
+        "type": "tab",
+        "label": "Sensores",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "c23cbb183a954137",
+        "type": "tab",
+        "label": "Cliente",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "4074f56338e0c6cd",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "86fa0ba74d2bf07e",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#2a9286",
+            "primary": "#000000",
+            "bgPage": "#000000",
+            "groupBg": "#535050",
+            "groupOutline": "#000000"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "c4768ef2a755a006",
+        "type": "ui-page",
+        "name": "Page 1",
+        "ui": "4074f56338e0c6cd",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "86fa0ba74d2bf07e",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": 0,
+                "cols": 3
+            },
+            {
+                "name": "Tablet",
+                "px": 576,
+                "cols": 6
+            },
+            {
+                "name": "Small Desktop",
+                "px": 768,
+                "cols": 9
+            },
+            {
+                "name": "Desktop",
+                "px": 1024,
+                "cols": 12
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "408cb6fb88ff3691",
+        "type": "ui-group",
+        "name": "Group 1",
+        "page": "c4768ef2a755a006",
+        "width": "3",
+        "height": "3",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "a5247f96b933a03a",
+        "type": "ui-group",
+        "name": "Group 2",
+        "page": "c4768ef2a755a006",
+        "width": "3",
+        "height": "3",
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "fc9bb3a95a0a87e2",
+        "type": "ui-group",
+        "name": "Grupo4",
+        "page": "c4768ef2a755a006",
+        "width": "3",
+        "height": "3",
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "96c73d4e9e2a8b8b",
+        "type": "ui-group",
+        "name": "Grupo3",
+        "page": "c4768ef2a755a006",
+        "width": "3",
+        "height": "3",
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "41e488707c33bb07",
+        "type": "ui-group",
+        "name": "Group 5",
+        "page": "c4768ef2a755a006",
+        "width": 6,
+        "height": 1,
+        "order": 5,
+        "showTitle": true,
+        "className": "",
+        "visible": true,
+        "disabled": false,
+        "groupType": "default"
+    },
+    {
+        "id": "129b27636a16c59a",
+        "type": "ui-group",
+        "name": "Group1",
+        "page": "",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "grpInputs",
+        "type": "ui-group",
+        "name": "Botones",
+        "page": "",
+        "width": "6",
+        "order": 2
+    },
+    {
+        "id": "grpCharts",
+        "type": "ui-group",
+        "name": "Gráficos",
+        "page": "",
+        "width": "6",
+        "order": 1
+    },
+    {
+        "id": "27325b4b6187ef9e",
+        "type": "ui-group",
+        "name": "Group 2",
+        "page": "",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "d946508f43b8dd98",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.hivemq.com",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "72415252.b2cadc",
+        "type": "ui_tab",
+        "name": "Home",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "3ba37fd4.6558f",
+        "type": "ui_group",
+        "name": "Example Flow",
+        "tab": "72415252.b2cadc",
+        "order": 1,
+        "disp": true,
+        "width": "8",
+        "collapse": false
+    },
+    {
+        "id": "7902431b2f4efc14",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "f779dd92.cf698",
+        "type": "ui_tab",
+        "name": "Charts",
+        "icon": "dashboard",
+        "order": 2
+    },
+    {
+        "id": "44d9222c.07961c",
+        "type": "ui_group",
+        "name": "Charts",
+        "tab": "f779dd92.cf698",
+        "order": 2,
+        "disp": false,
+        "width": "6"
+    },
+    {
+        "id": "afe97566.fbda58",
+        "type": "ui_group",
+        "name": "Inputs",
+        "tab": "f779dd92.cf698",
+        "order": 1,
+        "disp": false,
+        "width": "6"
+    },
+    {
+        "id": "ef33233b.dd28f",
+        "type": "ui_group",
+        "name": "Group 3",
+        "tab": "f779dd92.cf698",
+        "order": 3,
+        "disp": false,
+        "width": "6"
+    },
+    {
+        "id": "5a44e611b390eb82",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.hiveqm.com",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "0b8941d7a8d9dd18",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#ffffff",
+            "primary": "#0094CE",
+            "bgPage": "#eeeeee",
+            "groupBg": "#ffffff",
+            "groupOutline": "#cccccc"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "bb09c4974091c43f",
+        "type": "ui-group",
+        "name": "Clima",
+        "page": "",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": true,
+        "disabled": false,
+        "groupType": "default"
+    },
+    {
+        "id": "bb6ffa31d54bd342",
+        "type": "ui-group",
+        "name": "Clima",
+        "page": "",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "373f8cbf244020f6",
+        "type": "ui-page",
+        "name": "Leccion",
+        "ui": "4074f56338e0c6cd",
+        "path": "/page2",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "86fa0ba74d2bf07e",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "23b4799f03ac1bb9",
+        "type": "ui-group",
+        "name": "AQI",
+        "page": "373f8cbf244020f6",
+        "width": "4",
+        "height": "4",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "5e293b0c2fb2e247",
+        "type": "ui-group",
+        "name": "CO2",
+        "page": "373f8cbf244020f6",
+        "width": "4",
+        "height": "4",
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "a60c325e38249148",
+        "type": "ui-group",
+        "name": "PM2.5",
+        "page": "373f8cbf244020f6",
+        "width": "4",
+        "height": "4",
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "9541fa66554d08d2",
+        "type": "ui-group",
+        "name": "Estado",
+        "page": "373f8cbf244020f6",
+        "width": "5",
+        "height": "5",
+        "order": 4,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "b95ae99f2f910404",
+        "type": "inject",
+        "z": "de627fe474a2b1ba",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "60",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 170,
+        "y": 100,
+        "wires": [
+            [
+                "9ef239c053aa5b0c"
+            ]
+        ]
+    },
+    {
+        "id": "9ef239c053aa5b0c",
+        "type": "random",
+        "z": "de627fe474a2b1ba",
+        "name": "",
+        "low": "0",
+        "high": "500",
+        "inte": "true",
+        "property": "payload",
+        "x": 360,
+        "y": 100,
+        "wires": [
+            [
+                "4d4604a361254aba",
+                "537572407610ecbd"
+            ]
+        ]
+    },
+    {
+        "id": "4d4604a361254aba",
+        "type": "mqtt out",
+        "z": "de627fe474a2b1ba",
+        "name": "AQI",
+        "topic": "aire/aqi",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "d946508f43b8dd98",
+        "x": 550,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "9a372733bccb8aec",
+        "type": "inject",
+        "z": "de627fe474a2b1ba",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "120",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 170,
+        "y": 240,
+        "wires": [
+            [
+                "e4e56326dafeaf64"
+            ]
+        ]
+    },
+    {
+        "id": "e4e56326dafeaf64",
+        "type": "random",
+        "z": "de627fe474a2b1ba",
+        "name": "",
+        "low": "300",
+        "high": "2000",
+        "inte": "true",
+        "property": "payload",
+        "x": 360,
+        "y": 240,
+        "wires": [
+            [
+                "63e5c9a4280f5e72",
+                "a08f8290c9ee2544"
+            ]
+        ]
+    },
+    {
+        "id": "63e5c9a4280f5e72",
+        "type": "mqtt out",
+        "z": "de627fe474a2b1ba",
+        "name": "CO2",
+        "topic": "aire/co2",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "d946508f43b8dd98",
+        "x": 550,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "6bded2704c56b191",
+        "type": "inject",
+        "z": "de627fe474a2b1ba",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "30",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 170,
+        "y": 360,
+        "wires": [
+            [
+                "a4e767754a4e6ca8"
+            ]
+        ]
+    },
+    {
+        "id": "a4e767754a4e6ca8",
+        "type": "random",
+        "z": "de627fe474a2b1ba",
+        "name": "",
+        "low": "0",
+        "high": "250",
+        "inte": "true",
+        "property": "payload",
+        "x": 360,
+        "y": 360,
+        "wires": [
+            [
+                "4f8bee753775d00b",
+                "2afa098b3bfc0220"
+            ]
+        ]
+    },
+    {
+        "id": "4f8bee753775d00b",
+        "type": "mqtt out",
+        "z": "de627fe474a2b1ba",
+        "name": "PM25",
+        "topic": "aire/pm25",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "d946508f43b8dd98",
+        "x": 550,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "b95c1ad3fbd3d92f",
+        "type": "inject",
+        "z": "de627fe474a2b1ba",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "60",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 170,
+        "y": 460,
+        "wires": [
+            [
+                "403466d547ca5d4e"
+            ]
+        ]
+    },
+    {
+        "id": "280bab4aea0c1efa",
+        "type": "mqtt out",
+        "z": "de627fe474a2b1ba",
+        "name": "Estado",
+        "topic": "aire/estado",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "d946508f43b8dd98",
+        "x": 560,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "537572407610ecbd",
+        "type": "debug",
+        "z": "de627fe474a2b1ba",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 560,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "a08f8290c9ee2544",
+        "type": "debug",
+        "z": "de627fe474a2b1ba",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 560,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "2afa098b3bfc0220",
+        "type": "debug",
+        "z": "de627fe474a2b1ba",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 560,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "aa55f38bdf8a0c2e",
+        "type": "debug",
+        "z": "de627fe474a2b1ba",
+        "name": "debug 5",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 560,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "403466d547ca5d4e",
+        "type": "function",
+        "z": "de627fe474a2b1ba",
+        "name": "function 1",
+        "func": "msg.payload = {\n    sistema: {\n        nombre: \"Monitoreo Ambiental Inteligente\",\n        ubicacion: \"Laboratorio IoT\",\n        estado: {\n            ventilacion: \"apagada\",\n            alarmaCO2: false,\n            alarmaPM25: false\n        }\n    }\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 360,
+        "y": 460,
+        "wires": [
+            [
+                "280bab4aea0c1efa",
+                "aa55f38bdf8a0c2e"
+            ]
+        ]
+    },
+    {
+        "id": "abe06db09ac01002",
+        "type": "mqtt in",
+        "z": "c23cbb183a954137",
+        "name": "",
+        "topic": "aire/aqi",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "d946508f43b8dd98",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 100,
+        "wires": [
+            [
+                "3dcd039485860725",
+                "1739531ffdfb4a7d"
+            ]
+        ]
+    },
+    {
+        "id": "3dcd039485860725",
+        "type": "ui-gauge",
+        "z": "c23cbb183a954137",
+        "name": "AQI",
+        "group": "23b4799f03ac1bb9",
+        "order": 2,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Sensor de calidad del aire (AQI)",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "índice AQI",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": 10,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 350,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "1739531ffdfb4a7d",
+        "type": "ui-text",
+        "z": "c23cbb183a954137",
+        "group": "23b4799f03ac1bb9",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "text",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 350,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "2d71431e943fa9c2",
+        "type": "mqtt in",
+        "z": "c23cbb183a954137",
+        "name": "",
+        "topic": "aire/co2",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "d946508f43b8dd98",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 240,
+        "wires": [
+            [
+                "60d24c254fa96fed",
+                "9dbc027f4e5b608f"
+            ]
+        ]
+    },
+    {
+        "id": "60d24c254fa96fed",
+        "type": "ui-gauge",
+        "z": "c23cbb183a954137",
+        "name": "CO2",
+        "group": "5e293b0c2fb2e247",
+        "order": 1,
+        "value": "payload",
+        "valueType": "msg",
+        "width": 3,
+        "height": 3,
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": "Sensor de concentración de CO₂",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": "ppm",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": 10,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 350,
+        "y": 240,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "9dbc027f4e5b608f",
+        "type": "ui-chart",
+        "z": "c23cbb183a954137",
+        "group": "5e293b0c2fb2e247",
+        "name": "",
+        "label": "chart",
+        "order": 2,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "4",
+        "height": "3",
+        "className": "",
+        "interpolation": "linear",
+        "x": 350,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6a99e130a0bd4863",
+        "type": "mqtt in",
+        "z": "c23cbb183a954137",
+        "name": "",
+        "topic": "aire/co2",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "d946508f43b8dd98",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 150,
+        "y": 360,
+        "wires": [
+            [
+                "18ab362629d497c5"
+            ]
+        ]
+    },
+    {
+        "id": "18ab362629d497c5",
+        "type": "ui-gauge",
+        "z": "c23cbb183a954137",
+        "name": "PM25",
+        "group": "a60c325e38249148",
+        "order": 1,
+        "value": "payload",
+        "valueType": "msg",
+        "width": "4",
+        "height": "4",
+        "gtype": "gauge-half",
+        "gstyle": "needle",
+        "title": " Sensor de partículas PM2.5",
+        "alwaysShowTitle": false,
+        "floatingTitlePosition": "top-left",
+        "units": " µg/m³",
+        "icon": "",
+        "prefix": "",
+        "suffix": "",
+        "segments": [
+            {
+                "from": "0",
+                "color": "#5cd65c",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "4",
+                "color": "#ffc800",
+                "text": "",
+                "textType": "label"
+            },
+            {
+                "from": "7",
+                "color": "#ea5353",
+                "text": "",
+                "textType": "label"
+            }
+        ],
+        "min": 0,
+        "max": 10,
+        "sizeThickness": 16,
+        "sizeGap": 4,
+        "sizeKeyThickness": 8,
+        "styleRounded": true,
+        "styleGlow": false,
+        "className": "",
+        "x": 350,
+        "y": 360,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "8dbb0ac6c17095c3",
+        "type": "mqtt in",
+        "z": "c23cbb183a954137",
+        "name": "",
+        "topic": "aire/estado",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "d946508f43b8dd98",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 160,
+        "y": 460,
+        "wires": [
+            [
+                "cc4820ebdbb03ea5",
+                "a210f06e6778e5d6",
+                "74efcd02fb3847d6"
+            ]
+        ]
+    },
+    {
+        "id": "7d524e83af4197e2",
+        "type": "ui-text",
+        "z": "c23cbb183a954137",
+        "group": "9541fa66554d08d2",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Ventilacion:",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 610,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "3bdd08ef8322d89c",
+        "type": "ui-text",
+        "z": "c23cbb183a954137",
+        "group": "9541fa66554d08d2",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Alarma CO2:",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 610,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "12aaa14579aabadf",
+        "type": "ui-text",
+        "z": "c23cbb183a954137",
+        "group": "9541fa66554d08d2",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Alarma PM2.5",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#717171",
+        "wrapText": false,
+        "className": "",
+        "value": "payload",
+        "valueType": "msg",
+        "x": 620,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "cc4820ebdbb03ea5",
+        "type": "function",
+        "z": "c23cbb183a954137",
+        "name": "pm25",
+        "func": "msg.payload = msg.payload.sistema.estado.alarmaPM25;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 580,
+        "wires": [
+            [
+                "12aaa14579aabadf"
+            ]
+        ]
+    },
+    {
+        "id": "a210f06e6778e5d6",
+        "type": "function",
+        "z": "c23cbb183a954137",
+        "name": "co2",
+        "func": "msg.payload = msg.payload.sistema.estado.alarmaCO2;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 370,
+        "y": 520,
+        "wires": [
+            [
+                "3bdd08ef8322d89c"
+            ]
+        ]
+    },
+    {
+        "id": "74efcd02fb3847d6",
+        "type": "function",
+        "z": "c23cbb183a954137",
+        "name": "ventilacion",
+        "func": "msg.payload = msg.payload.sistema.estado.ventilacion;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 460,
+        "wires": [
+            [
+                "7d524e83af4197e2"
+            ]
+        ]
+    }
+]
