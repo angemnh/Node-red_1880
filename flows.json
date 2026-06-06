@@ -16,6 +16,14 @@
         "env": []
     },
     {
+        "id": "39f8c6908faa9f4e",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
         "id": "4074f56338e0c6cd",
         "type": "ui-base",
         "name": "My Dashboard",
@@ -1348,5 +1356,50 @@
                 "7d524e83af4197e2"
             ]
         ]
+    },
+    {
+        "id": "05fb01b1dd71d963",
+        "type": "inject",
+        "z": "39f8c6908faa9f4e",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "Hola Mundo",
+        "payloadType": "str",
+        "x": 190,
+        "y": 120,
+        "wires": [
+            [
+                "459541da80b30752"
+            ]
+        ]
+    },
+    {
+        "id": "459541da80b30752",
+        "type": "debug",
+        "z": "39f8c6908faa9f4e",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 500,
+        "y": 120,
+        "wires": []
     }
 ]
