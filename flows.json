@@ -1378,7 +1378,7 @@
         "topic": "",
         "payload": "Hola Mundo",
         "payloadType": "str",
-        "x": 190,
+        "x": 230,
         "y": 120,
         "wires": [
             [
