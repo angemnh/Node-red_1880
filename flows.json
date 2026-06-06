@@ -1378,8 +1378,8 @@
         "topic": "",
         "payload": "Hola Mundo",
         "payloadType": "str",
-        "x": 230,
-        "y": 120,
+        "x": 270,
+        "y": 140,
         "wires": [
             [
                 "459541da80b30752"
@@ -1398,8 +1398,8 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 500,
-        "y": 120,
+        "x": 520,
+        "y": 140,
         "wires": []
     }
 ]
