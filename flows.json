@@ -1378,7 +1378,7 @@
         "topic": "",
         "payload": "Hola Mundo",
         "payloadType": "str",
-        "x": 270,
+        "x": 310,
         "y": 140,
         "wires": [
             [
@@ -1398,7 +1398,7 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 520,
+        "x": 480,
         "y": 140,
         "wires": []
     }
